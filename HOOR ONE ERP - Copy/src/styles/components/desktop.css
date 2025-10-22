@@ -1,0 +1,765 @@
+/* HOOR ONE ERP - Compact Desktop Component Styles */
+
+.desktop {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 16px 20px 48px 20px;
+}
+
+/* Compact Desktop Header */
+.desktop-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 16px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Compact Logo */
+.desktop-logo {
+    flex-shrink: 0;
+}
+
+.desktop-logo svg {
+    width: 140px;
+    height: 40px;
+    display: block;
+}
+
+/* Compact Search Bar */
+.desktop-searchbar {
+    flex: 1;
+    max-width: 600px;
+    margin: 0 24px;
+    display: flex;
+    align-items: center;
+    background: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 20px;
+    padding: 0 16px;
+    transition: all 0.3s ease;
+}
+
+.desktop-searchbar:focus-within {
+    background: white;
+    border-color: var(--brand-primary);
+    box-shadow: 0 0 0 3px rgba(59, 52, 114, 0.1);
+}
+
+.desktop-searchbar i {
+    color: #6c757d;
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+.desktop-searchbar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+    color: #212529;
+    padding: 8px 0;
+}
+
+.desktop-searchbar input::placeholder {
+    color: #adb5bd;
+}
+
+.desktop-searchbar .voice-btn {
+    background: transparent;
+    border: none;
+    color: var(--brand-accent);
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    margin-left: 8px;
+}
+
+.desktop-searchbar .voice-btn:hover {
+    background: rgba(244, 122, 32, 0.1);
+}
+
+.desktop-searchbar .voice-btn i {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Compact Icons Grid */
+.desktop-icons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+    gap: 12px 16px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Compact Desktop Icon */
+.desktop-icon.compact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    background: transparent;
+    position: relative;
+}
+
+.desktop-icon.compact:hover {
+    background: rgba(255, 255, 255, 0.8);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.desktop-icon.compact:active {
+    transform: translateY(-1px) scale(0.98);
+}
+
+/* Compact Icon Badge */
+.icon-badge {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.25s ease;
+    position: relative;
+}
+
+.desktop-icon.compact:hover .icon-badge {
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.icon-badge i {
+    font-size: 22px;
+    color: white;
+}
+
+.desktop-icon.compact span {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-primary);
+    text-align: center;
+    line-height: 1.2;
+    max-width: 90px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Old Desktop Icon Styles (for compatibility) */
+.desktop-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+    width: 80px;
+    text-align: center;
+}
+
+.desktop-icon:not(.compact):hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.desktop-icon-img {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 6px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.2s ease;
+}
+
+.desktop-icon-img i {
+    font-size: 24px;
+    color: white;
+}
+
+.desktop-icon:hover .desktop-icon-img {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.desktop-icon-text {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Dark Theme Support */
+.dark-theme .desktop-header {
+    background: rgba(30, 30, 30, 0.95);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme .desktop-searchbar {
+    background: #2a2a2a;
+    border-color: #444;
+}
+
+.dark-theme .desktop-searchbar:focus-within {
+    background: #333;
+    border-color: var(--brand-primary);
+}
+
+.dark-theme .desktop-searchbar input {
+    color: #e0e0e0;
+}
+
+.dark-theme .desktop-searchbar input::placeholder {
+    color: #6c757d;
+}
+
+.dark-theme .desktop-icon.compact:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme .desktop-icon.compact span {
+    color: #e0e0e0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .desktop-header {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .desktop-searchbar {
+        margin: 0;
+        max-width: 100%;
+    }
+    
+    .desktop-icons-grid {
+        grid-template-columns: repeat(auto-fill, minmax(75px, 1fr));
+        gap: 10px 12px;
+        padding: 12px;
+    }
+    
+    .icon-badge {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .icon-badge i {
+        font-size: 18px;
+    }
+    
+    .desktop-icon.compact span {
+        font-size: 10px;
+    }
+}
+
+/* ============================================
+   LAYOUT 1: COMPACT LAYOUT (DEFAULT)
+   ============================================ */
+.desktop.layout-compact,
+.desktop {
+    /* Current default compact layout */
+}
+
+/* ============================================
+   LAYOUT 2: CLASSIC LAYOUT
+   ============================================ */
+.desktop.layout-classic {
+    padding: 0;
+}
+
+.desktop.layout-classic .desktop-header {
+    display: none;
+}
+
+.desktop.layout-classic .desktop-icons-grid {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0;
+    max-width: 100px;
+}
+
+.desktop.layout-classic .desktop-icon.compact {
+    flex-direction: column;
+}
+
+.desktop.layout-classic .icon-badge {
+    width: 64px;
+    height: 64px;
+}
+
+.desktop.layout-classic .icon-badge i {
+    font-size: 28px;
+}
+
+.desktop.layout-classic .desktop-icon.compact span {
+    font-size: 12px;
+    max-width: 100px;
+}
+
+/* Classic Layout - Centered Branding */
+.desktop.layout-classic::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    height: 200px;
+    background: url('data:image/svg+xml,<svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%233B3472;stop-opacity:0.1"/><stop offset="100%" style="stop-color:%23F47A20;stop-opacity:0.1"/></linearGradient></defs><text x="200" y="100" text-anchor="middle" font-family="Arial" font-size="48" font-weight="bold" fill="url(%23g)">HOOR ONE</text><text x="200" y="130" text-anchor="middle" font-family="Arial" font-size="16" fill="%23666">Enterprise Resource Planning</text></svg>') center no-repeat;
+    background-size: contain;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Classic Layout - Search at Bottom */
+.desktop.layout-classic::after {
+    content: '';
+    position: absolute;
+    bottom: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 50px;
+    z-index: 1;
+}
+
+/* ============================================
+   LAYOUT 3: GRID LAYOUT
+   ============================================ */
+.desktop.layout-grid {
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.desktop.layout-grid .desktop-header {
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 40px;
+}
+
+.desktop.layout-grid .desktop-icons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 20px 24px;
+    max-width: 1000px;
+    width: 100%;
+    padding: 0;
+    justify-items: center;
+}
+
+.desktop.layout-grid .desktop-icon.compact {
+    width: 100px;
+}
+
+.desktop.layout-grid .icon-badge {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+}
+
+.desktop.layout-grid .icon-badge i {
+    font-size: 26px;
+}
+
+.desktop.layout-grid .desktop-icon.compact span {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ============================================
+   LAYOUT 4: DASHBOARD LAYOUT
+   ============================================ */
+.desktop.layout-dashboard {
+    padding: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto 1fr 1fr;
+    gap: 16px;
+}
+
+.desktop.layout-dashboard .desktop-header {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+.desktop.layout-dashboard .desktop-icons-grid {
+    grid-column: 1 / -1;
+    grid-row: 2 / -1;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    padding: 0;
+    align-content: start;
+}
+
+.desktop.layout-dashboard .desktop-icon.compact {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.desktop.layout-dashboard .desktop-icon.compact:hover {
+    background: white;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.desktop.layout-dashboard .icon-badge {
+    width: 48px;
+    height: 48px;
+}
+
+.desktop.layout-dashboard .icon-badge i {
+    font-size: 20px;
+}
+
+/* Quick Access Panels for Dashboard Layout */
+.desktop.layout-dashboard::before {
+    content: '';
+    grid-column: 1;
+    grid-row: 2 / -1;
+    background: rgba(59, 52, 114, 0.05);
+    border-radius: 12px;
+    border: 1px solid rgba(59, 52, 114, 0.1);
+}
+
+.desktop.layout-dashboard::after {
+    content: '';
+    grid-column: 3;
+    grid-row: 2;
+    background: rgba(244, 122, 32, 0.05);
+    border-radius: 12px;
+    border: 1px solid rgba(244, 122, 32, 0.1);
+}
+
+/* RTL Support */
+[dir="rtl"] .desktop-searchbar i {
+    margin-right: 0;
+    margin-left: 10px;
+}
+
+[dir="rtl"] .desktop-searchbar .voice-btn {
+    margin-left: 0;
+    margin-right: 8px;
+}
+
+[dir="rtl"] .desktop.layout-classic .desktop-icons-grid {
+    left: auto;
+    right: 20px;
+}
+
+/* Dark Theme for Layouts */
+.dark-theme.desktop.layout-dashboard .desktop-icon.compact {
+    background: rgba(40, 40, 40, 0.9);
+    border-color: rgba(255, 255, 255, 0.05);
+}
+
+.dark-theme.desktop.layout-dashboard .desktop-icon.compact:hover {
+    background: #333;
+}
+
+.dark-theme.desktop.layout-dashboard::before {
+    background: rgba(59, 52, 114, 0.15);
+    border-color: rgba(59, 52, 114, 0.2);
+}
+
+.dark-theme.desktop.layout-dashboard::after {
+    background: rgba(244, 122, 32, 0.15);
+    border-color: rgba(244, 122, 32, 0.2);
+}
+
+/* ============================================
+   LAYOUT 5: MINIMAL LAYOUT
+   ============================================ */
+.desktop.layout-minimal {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 48px);
+}
+
+.desktop.layout-minimal .desktop-header {
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 60px;
+    background: rgba(255, 255, 255, 0.8);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.desktop.layout-minimal .desktop-icons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 30px 40px;
+    max-width: 1000px;
+    width: 100%;
+    padding: 40px;
+    justify-items: center;
+}
+
+.desktop.layout-minimal .desktop-icon.compact {
+    background: rgba(255, 255, 255, 0.6);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 20px;
+    border-radius: 20px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.desktop.layout-minimal .desktop-icon.compact:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.desktop.layout-minimal .icon-badge {
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.desktop.layout-minimal .icon-badge i {
+    font-size: 28px;
+}
+
+.desktop.layout-minimal .desktop-icon.compact span {
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 12px;
+}
+
+/* ============================================
+   LAYOUT 6: PRODUCTIVITY LAYOUT
+   ============================================ */
+.desktop.layout-productivity {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 280px 1fr 320px;
+    grid-template-rows: auto 1fr;
+    gap: 20px;
+}
+
+.desktop.layout-productivity .desktop-header {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+.desktop.layout-productivity .desktop-icons-grid {
+    grid-column: 2;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 16px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 16px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.desktop.layout-productivity .desktop-icon.compact {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 14px;
+    border-radius: 12px;
+}
+
+.desktop.layout-productivity .desktop-icon.compact:hover {
+    background: white;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.desktop.layout-productivity .icon-badge {
+    width: 50px;
+    height: 50px;
+}
+
+/* Productivity Layout - Left Sidebar */
+.desktop.layout-productivity::before {
+    content: '';
+    grid-column: 1;
+    grid-row: 2;
+    background: rgba(59, 52, 114, 0.05);
+    border-radius: 16px;
+    border: 1px solid rgba(59, 52, 114, 0.1);
+}
+
+/* Productivity Layout - Right Panel */
+.desktop.layout-productivity::after {
+    content: '';
+    grid-column: 3;
+    grid-row: 2;
+    background: rgba(244, 122, 32, 0.05);
+    border-radius: 16px;
+    border: 1px solid rgba(244, 122, 32, 0.1);
+}
+
+/* ============================================
+   LAYOUT 7: MODERN LAYOUT
+   ============================================ */
+.desktop.layout-modern {
+    padding: 30px;
+    background: linear-gradient(135deg, rgba(59, 52, 114, 0.05) 0%, rgba(244, 122, 32, 0.05) 100%);
+    position: relative;
+}
+
+.desktop.layout-modern::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        radial-gradient(circle at 20% 80%, rgba(59, 52, 114, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(244, 122, 32, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.desktop.layout-modern .desktop-header {
+    background: rgba(255, 255, 255, 0.9);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+.desktop.layout-modern .desktop-icons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 24px 28px;
+    padding: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.desktop.layout-modern .desktop-icon.compact {
+    background: rgba(255, 255, 255, 0.8);
+    -webkit-backdrop-filter: blur(15px);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.desktop.layout-modern .desktop-icon.compact:hover {
+    background: rgba(255, 255, 255, 0.95);
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.desktop.layout-modern .icon-badge {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+    box-shadow: 0 4px 16px rgba(59, 52, 114, 0.3);
+}
+
+.desktop.layout-modern .icon-badge i {
+    font-size: 24px;
+    color: white;
+}
+
+/* ============================================
+   LAYOUT 8: WORKSPACE LAYOUT
+   ============================================ */
+.desktop.layout-workspace {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 16px;
+    height: calc(100vh - 68px);
+}
+
+.desktop.layout-workspace .desktop-header {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+.desktop.layout-workspace .desktop-icons-grid {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 12px;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    align-content: start;
+    max-height: 100%;
+    overflow-y: auto;
+}
+
+.desktop.layout-workspace .desktop-icon.compact {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.desktop.layout-workspace .desktop-icon.compact:hover {
+    background: white;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.desktop.layout-workspace .icon-badge {
+    width: 44px;
+    height: 44px;
+}
+
+/* Workspace Layout - Multiple Work Areas */
+.desktop.layout-workspace .workspace-area {
+    position: absolute;
+    border: 2px dashed rgba(59, 52, 114, 0.2);
+    border-radius: 8px;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.desktop.layout-workspace .workspace-area.active {
+    border-color: rgba(59, 52, 114, 0.5);
+    background: rgba(59, 52, 114, 0.05);
+}

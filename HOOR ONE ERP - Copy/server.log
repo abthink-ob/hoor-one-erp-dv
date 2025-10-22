@@ -1,0 +1,80 @@
+
+> hoor-one-erp@1.0.0 dev
+> node tools/dev-server.js
+
+🚀 Development server running at:
+   Local:   http://0.0.0.0:12000
+   Network: http://0.0.0.0:12000
+
+📁 Serving files from:
+   Source: /workspace/project/HOOR ONE ERP - Copy/src
+   Public: /workspace/project/HOOR ONE ERP - Copy/public
+
+Press Ctrl+C to stop the server
+➕ File added: src/index.html
+➕ File added: src/styles/main.css
+➕ File added: src/scripts/core/app.js
+➕ File added: src/scripts/core/desktop.js
+➕ File added: src/scripts/core/plugin-manager.js
+➕ File added: src/scripts/core/window-manager.js
+➕ File added: src/scripts/modules/ai.js
+➕ File added: src/scripts/modules/analytics.js
+➕ File added: src/scripts/modules/crm.js
+➕ File added: src/scripts/modules/dashboard.js
+➕ File added: src/scripts/modules/finance.js
+➕ File added: src/scripts/modules/hr.js
+➕ File added: src/scripts/modules/inventory.js
+➕ File added: src/scripts/modules/marketplace.js
+➕ File added: src/scripts/modules/purchase.js
+➕ File added: src/scripts/modules/reports.js
+➕ File added: src/scripts/modules/sales.js
+➕ File added: src/scripts/modules/settings.js
+➕ File added: src/scripts/utils/helpers.js
+➕ File added: src/styles/base/reset.css
+➕ File added: src/styles/base/variables.css
+➕ File added: src/styles/components/buttons.css
+➕ File added: src/styles/components/charts.css
+➕ File added: src/styles/components/desktop.css
+➕ File added: src/styles/components/forms.css
+➕ File added: src/styles/components/modals.css
+➕ File added: src/styles/components/settings.css
+➕ File added: src/styles/components/tables.css
+➕ File added: src/styles/components/taskbar.css
+➕ File added: src/styles/components/window.css
+➕ File added: src/styles/themes/dark.css
+➕ File added: src/styles/themes/light.css
+➕ File added: src/styles/modules/ai.css
+➕ File added: src/styles/modules/analytics.css
+➕ File added: src/styles/modules/crm.css
+➕ File added: src/styles/modules/dashboard.css
+➕ File added: src/styles/modules/finance.css
+➕ File added: src/styles/modules/hr.css
+➕ File added: src/styles/modules/inventory.css
+➕ File added: src/styles/modules/marketplace.css
+➕ File added: src/styles/modules/purchase.css
+➕ File added: src/styles/modules/reports.css
+➕ File added: src/styles/modules/sales.css
+➕ File added: src/styles/modules/settings.css
+➕ File added: src/styles/utilities/animations.css
+➕ File added: src/styles/utilities/colors.css
+➕ File added: src/styles/utilities/responsive.css
+➕ File added: src/styles/utilities/spacing.css
+➕ File added: src/styles/utilities/typography.css
+➕ File added: src/scripts/core/database.js
+📝 File changed: src/index.html
+📝 File changed: src/scripts/modules/inventory.js
+📝 File changed: src/scripts/modules/inventory.js
+📝 File changed: src/scripts/modules/inventory.js
+📝 File changed: src/scripts/modules/inventory.js
+📝 File changed: src/scripts/core/app.js
+📝 File changed: src/styles/components/window.css
+📝 File changed: src/styles/components/window.css
+📝 File changed: src/styles/components/window.css
+📝 File changed: src/styles/components/window.css
+📝 File changed: src/styles/components/tables.css
+📝 File changed: src/styles/components/tables.css
+📝 File changed: src/styles/components/tables.css
+📝 File changed: src/styles/components/tables.css
+📝 File changed: src/styles/components/tables.css
+➕ File added: src/scripts/core/pocketbase.js
+📝 File changed: src/index.html

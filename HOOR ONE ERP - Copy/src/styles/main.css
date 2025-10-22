@@ -1,0 +1,64 @@
+/* HOOR ONE ERP - Main Stylesheet */
+
+/* Base Styles */
+@import './base/variables.css';
+@import './base/reset.css';
+
+/* Component Styles */
+@import './components/desktop.css';
+@import './components/taskbar.css';
+@import './components/window.css';
+@import './components/forms.css';
+@import './components/tables.css';
+@import './components/buttons.css';
+@import './components/modals.css';
+@import './components/charts.css';
+@import './components/settings.css';
+@import './modules/settings.css';
+
+/* Module Styles */
+@import './modules/inventory.css';
+@import './modules/marketplace.css';
+@import './modules/sales.css';
+@import './modules/purchase.css';
+@import './modules/crm.css';
+@import './modules/finance.css';
+@import './modules/hr.css';
+@import './modules/ai.css';
+@import './modules/dashboard.css';
+@import './modules/analytics.css';
+@import './modules/reports.css';
+
+/* Theme Styles */
+@import './themes/light.css';
+@import './themes/dark.css';
+
+/* Utility Styles */
+@import './utilities/spacing.css';
+@import './utilities/typography.css';
+@import './utilities/colors.css';
+@import './utilities/animations.css';
+
+/* Responsive Styles */
+@import './utilities/responsive.css';
+
+/* Print Styles */
+@media print {
+    .taskbar,
+    .desktop-icons,
+    .desktop-search,
+    .window-controls {
+        display: none !important;
+    }
+    
+    .window {
+        position: static !important;
+        box-shadow: none !important;
+        border: 1px solid #000 !important;
+        page-break-inside: avoid;
+    }
+    
+    .window-content {
+        padding: 0 !important;
+    }
+}

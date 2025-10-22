@@ -1,0 +1,31 @@
+/* HOOR ONE ERP - Color Utilities */
+
+/* Background Colors */
+.bg-primary { background-color: var(--bg-primary); }
+.bg-secondary { background-color: var(--bg-secondary); }
+.bg-card { background-color: var(--bg-card); }
+.bg-brand { background-color: var(--brand-primary); }
+.bg-accent { background-color: var(--brand-accent); }
+.bg-success { background-color: var(--success); }
+.bg-warning { background-color: var(--warning); }
+.bg-danger { background-color: var(--danger); }
+.bg-info { background-color: var(--info); }
+.bg-white { background-color: white; }
+.bg-transparent { background-color: transparent; }
+
+/* Border Colors */
+.border-primary { border-color: var(--border); }
+.border-brand { border-color: var(--brand-primary); }
+.border-accent { border-color: var(--brand-accent); }
+.border-success { border-color: var(--success); }
+.border-warning { border-color: var(--warning); }
+.border-danger { border-color: var(--danger); }
+.border-info { border-color: var(--info); }
+.border-transparent { border-color: transparent; }
+
+/* Opacity */
+.opacity-0 { opacity: 0; }
+.opacity-25 { opacity: 0.25; }
+.opacity-50 { opacity: 0.5; }
+.opacity-75 { opacity: 0.75; }
+.opacity-100 { opacity: 1; }

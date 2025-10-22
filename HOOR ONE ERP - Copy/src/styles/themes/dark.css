@@ -1,0 +1,163 @@
+/* HOOR ONE ERP - Dark Theme */
+
+.dark-theme {
+    /* Background Colors */
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --bg-card: #242424;
+    
+    /* Text Colors */
+    --text-primary: #ffffff;
+    --text-secondary: #b3b3b3;
+    
+    /* Border Colors */
+    --border: #404040;
+    
+    /* Shadow Colors */
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.4);
+    
+    /* Status Colors (keep same for consistency) */
+    --success: #10b981;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --info: #3b82f6;
+}
+
+/* Dark theme specific styles */
+.dark-theme body {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: var(--text-primary);
+}
+
+.dark-theme .desktop {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+}
+
+.dark-theme .window {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-lg);
+}
+
+.dark-theme .window-header {
+    background: linear-gradient(90deg, var(--hoor-primary) 0%, var(--hoor-primary-light) 100%);
+}
+
+.dark-theme .data-table {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+}
+
+.dark-theme .data-table th {
+    background: linear-gradient(135deg, var(--brand-primary), var(--primary-light));
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme .data-table td {
+    border-bottom: 1px solid var(--border);
+}
+
+.dark-theme .data-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.dark-theme .taskbar {
+    background: linear-gradient(135deg, var(--hoor-primary) 0%, var(--hoor-primary-dark) 100%);
+    border-top: 1px solid var(--border);
+}
+
+.dark-theme .start-menu {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+}
+
+.dark-theme .modal {
+    background: var(--bg-card);
+}
+
+.dark-theme .notification {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+}
+
+.dark-theme .form-input,
+.dark-theme .form-select,
+.dark-theme .form-textarea {
+    background: var(--bg-primary);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+}
+
+.dark-theme .form-input:focus,
+.dark-theme .form-select:focus,
+.dark-theme .form-textarea:focus {
+    border-color: var(--brand-accent);
+    background: var(--bg-card);
+}
+
+.dark-theme .btn-outline {
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+}
+
+.dark-theme .btn-outline:hover {
+    background: var(--bg-primary);
+}
+
+.dark-theme .stat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+}
+
+.dark-theme .chart-container {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+}
+
+.dark-theme .search-input-wrapper {
+    background: rgba(36, 36, 36, 0.95);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme .search-input-wrapper:focus-within {
+    background: var(--bg-card);
+    border-color: var(--brand-accent);
+}
+
+.dark-theme .search-input {
+    color: var(--text-primary);
+}
+
+.dark-theme .search-input::placeholder {
+    color: var(--text-secondary);
+}
+
+/* Dark theme icon adjustments */
+.dark-theme .tray-icon {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.dark-theme .tray-icon:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Dark theme scrollbars */
+.dark-theme ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.dark-theme ::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+.dark-theme ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 4px;
+}
+
+.dark-theme ::-webkit-scrollbar-thumb:hover {
+    background: #606060;
+}

@@ -1,0 +1,342 @@
+/**
+ * HOOR ONE ERP - Settings UI Styles
+ * Professional settings interface with modern design
+ */
+
+/* Settings Container */
+.settings-container {
+    display: flex;
+    height: 100%;
+    background: var(--bg-primary);
+}
+
+/* Settings Sidebar */
+.settings-sidebar {
+    width: 200px;
+    background: var(--bg-secondary);
+    border-right: 1px solid var(--border);
+    padding: 1rem 0;
+}
+
+.settings-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.settings-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-left: 3px solid transparent;
+}
+
+.settings-nav-item:hover {
+    background: var(--bg-hover);
+    color: var(--brand-primary);
+}
+
+.settings-nav-item.active {
+    background: var(--bg-hover);
+    color: var(--brand-primary);
+    border-left-color: var(--brand-primary);
+}
+
+.settings-nav-item i {
+    width: 16px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Settings Content */
+.settings-content {
+    flex: 1;
+    padding: 2rem;
+    overflow-y: auto;
+    background: var(--bg-primary);
+}
+
+.settings-section {
+    display: none;
+}
+
+.settings-section.active {
+    display: block;
+}
+
+.settings-section h2 {
+    margin: 0 0 2rem 0;
+    color: var(--text-primary);
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.settings-group {
+    margin-bottom: 2rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.settings-group h3 {
+    margin: 0 0 1rem 0;
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.5rem;
+}
+
+.setting-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.setting-item:last-child {
+    border-bottom: none;
+}
+
+.setting-item label {
+    color: var(--text-primary);
+    font-weight: 500;
+    margin: 0;
+}
+
+.setting-item .form-input,
+.setting-item .form-select {
+    width: 200px;
+    margin: 0;
+}
+
+.setting-item .form-range {
+    width: 150px;
+    margin: 0 0.5rem;
+}
+
+.range-value {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    min-width: 40px;
+    text-align: center;
+}
+
+/* Toggle Switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--border);
+    transition: 0.3s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.3s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: var(--brand-primary);
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+/* Settings Footer */
+.settings-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border);
+}
+
+/* Dark Theme Settings */
+.dark-theme .settings-sidebar {
+    background: var(--bg-secondary);
+    border-right-color: var(--border);
+}
+
+.dark-theme .settings-nav-item {
+    color: var(--text-primary);
+}
+
+.dark-theme .settings-nav-item:hover {
+    background: var(--bg-hover);
+    color: var(--brand-primary);
+}
+
+.dark-theme .settings-nav-item.active {
+    background: var(--bg-hover);
+    color: var(--brand-primary);
+    border-left-color: var(--brand-primary);
+}
+
+.dark-theme .settings-content {
+    background: var(--bg-primary);
+}
+
+.dark-theme .settings-section h2 {
+    color: var(--text-primary);
+}
+
+.dark-theme .settings-group {
+    background: var(--bg-card);
+    border-color: var(--border);
+}
+
+.dark-theme .settings-group h3 {
+    color: var(--text-primary);
+    border-bottom-color: var(--border);
+}
+
+.dark-theme .setting-item {
+    border-bottom-color: var(--border);
+}
+
+.dark-theme .setting-item label {
+    color: var(--text-primary);
+}
+
+.dark-theme .range-value {
+    color: var(--text-secondary);
+}
+
+.dark-theme .settings-footer {
+    background: var(--bg-secondary);
+    border-top-color: var(--border);
+}
+
+/* Light Theme Settings */
+.light-theme .settings-sidebar {
+    background: var(--bg-secondary);
+    border-right-color: var(--border);
+}
+
+.light-theme .settings-nav-item {
+    color: var(--text-primary);
+}
+
+.light-theme .settings-nav-item:hover {
+    background: var(--bg-hover);
+    color: var(--brand-primary);
+}
+
+.light-theme .settings-nav-item.active {
+    background: var(--bg-hover);
+    color: var(--brand-primary);
+    border-left-color: var(--brand-primary);
+}
+
+.light-theme .settings-content {
+    background: var(--bg-primary);
+}
+
+.light-theme .settings-section h2 {
+    color: var(--text-primary);
+}
+
+.light-theme .settings-group {
+    background: var(--bg-card);
+    border-color: var(--border);
+}
+
+.light-theme .settings-group h3 {
+    color: var(--text-primary);
+    border-bottom-color: var(--border);
+}
+
+.light-theme .setting-item {
+    border-bottom-color: var(--border);
+}
+
+.light-theme .setting-item label {
+    color: var(--text-primary);
+}
+
+.light-theme .range-value {
+    color: var(--text-secondary);
+}
+
+.light-theme .settings-footer {
+    background: var(--bg-secondary);
+    border-top-color: var(--border);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .settings-container {
+        flex-direction: column;
+    }
+    
+    .settings-sidebar {
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+    
+    .settings-nav {
+        flex-direction: row;
+        overflow-x: auto;
+        padding: 0 1rem;
+    }
+    
+    .settings-nav-item {
+        white-space: nowrap;
+        min-width: 120px;
+    }
+    
+    .settings-content {
+        padding: 1rem;
+    }
+    
+    .setting-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .setting-item .form-input,
+    .setting-item .form-select {
+        width: 100%;
+    }
+    
+    .settings-footer {
+        flex-direction: column;
+        padding: 1rem;
+    }
+}

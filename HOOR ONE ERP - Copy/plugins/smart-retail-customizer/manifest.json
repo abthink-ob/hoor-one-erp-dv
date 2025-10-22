@@ -1,0 +1,41 @@
+{
+  "id": "smart-retail-customizer",
+  "name": "Smart Retail Customizer Pro",
+  "version": "2.0.0",
+  "description": "Advanced comprehensive customization suite for retail operations with AI-powered automation, workflow optimization, and smart business intelligence",
+  "author": "HOOR Retail Solutions",
+  "category": "retail",
+  "region": "gcc",
+  "price": 799.99,
+  "currency": "USD",
+  "main": "main.js",
+  "apiVersion": "1.0.0",
+  "requirements": {
+    "modules": ["inventory"],
+    "permissions": ["storage", "network", "ui", "automation"]
+  },
+  "features": [
+    "Advanced Workflow Automation",
+    "Smart Dashboard Builder",
+    "AI-Powered Insights",
+    "Custom Report Generator",
+    "Barcode & QR Integration",
+    "Voice Commands",
+    "Mobile Optimization",
+    "Real-time Analytics",
+    "Custom Alerts System",
+    "Multi-store Management",
+    "Staff Performance Tracking",
+    "Customer Behavior Analysis",
+    "Inventory Optimization",
+    "Price Management",
+    "Promotion Engine",
+    "Loyalty Integration"
+  ],
+  "tags": ["retail", "customization", "automation", "ai", "smart", "workflow", "analytics"],
+  "screenshots": ["dashboard.jpg", "customizer.jpg", "analytics.jpg", "mobile.jpg"],
+  "verified": true,
+  "lastUpdated": "2024-01-25",
+  "rating": 4.9,
+  "downloads": 3250
+}

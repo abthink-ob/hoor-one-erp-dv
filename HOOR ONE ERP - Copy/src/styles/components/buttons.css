@@ -1,0 +1,327 @@
+/* HOOR ONE ERP - Button Component Styles */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-sm);
+    padding: var(--space-md) var(--space-lg);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: var(--transition);
+    user-select: none;
+    white-space: nowrap;
+    min-height: 36px;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* Button Variants */
+.btn-primary {
+    background: linear-gradient(135deg, var(--brand-primary), var(--primary-light));
+    color: white;
+    box-shadow: 0 2px 4px rgba(59, 52, 114, 0.2);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--primary-light), var(--brand-primary));
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(59, 52, 114, 0.3);
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, var(--brand-accent), var(--accent-light));
+    color: white;
+    box-shadow: 0 2px 4px rgba(244, 122, 32, 0.2);
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(135deg, var(--accent-light), var(--brand-accent));
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(244, 122, 32, 0.3);
+}
+
+.btn-accent {
+    background: linear-gradient(135deg, var(--brand-secondary), var(--secondary-light));
+    color: white;
+    box-shadow: 0 2px 4px rgba(0, 155, 255, 0.2);
+}
+
+.btn-accent:hover {
+    background: linear-gradient(135deg, var(--secondary-light), var(--brand-secondary));
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 155, 255, 0.3);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, var(--success), #059669);
+    color: white;
+    box-shadow: 0 2px 4px rgba(16, 185, 129, 0.2);
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #059669, var(--success));
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(16, 185, 129, 0.3);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, var(--warning), #d97706);
+    color: white;
+    box-shadow: 0 2px 4px rgba(245, 158, 11, 0.2);
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg, #d97706, var(--warning));
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(245, 158, 11, 0.3);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, var(--danger), #dc2626);
+    color: white;
+    box-shadow: 0 2px 4px rgba(239, 68, 68, 0.2);
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #dc2626, var(--danger));
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(239, 68, 68, 0.3);
+}
+
+/* Outline Buttons */
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+}
+
+.btn-outline:hover {
+    background: var(--bg-primary);
+    border-color: var(--brand-accent);
+    color: var(--brand-accent);
+}
+
+.btn-outline-primary {
+    background: transparent;
+    border: 1px solid var(--brand-primary);
+    color: var(--brand-primary);
+}
+
+.btn-outline-primary:hover {
+    background: var(--brand-primary);
+    color: white;
+}
+
+.btn-outline-secondary {
+    background: transparent;
+    border: 1px solid var(--brand-accent);
+    color: var(--brand-accent);
+}
+
+.btn-outline-secondary:hover {
+    background: var(--brand-accent);
+    color: white;
+}
+
+/* Ghost Buttons */
+.btn-ghost {
+    background: transparent;
+    color: var(--text-primary);
+    border: none;
+    box-shadow: none;
+}
+
+.btn-ghost:hover {
+    background: var(--bg-primary);
+    color: var(--brand-accent);
+}
+
+/* Button Sizes */
+.btn-xs {
+    padding: var(--space-xs) var(--space-sm);
+    font-size: var(--font-size-xs);
+    min-height: 24px;
+}
+
+.btn-sm {
+    padding: var(--space-sm) var(--space-md);
+    font-size: var(--font-size-sm);
+    min-height: 32px;
+}
+
+.btn-lg {
+    padding: var(--space-lg) var(--space-xl);
+    font-size: var(--font-size-lg);
+    min-height: 44px;
+}
+
+.btn-xl {
+    padding: var(--space-xl) calc(var(--space-xl) * 1.5);
+    font-size: var(--font-size-xl);
+    min-height: 52px;
+}
+
+/* Button States */
+.btn-loading {
+    position: relative;
+    color: transparent;
+}
+
+.btn-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    border: 2px solid currentColor;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* Icon Buttons */
+.btn-icon {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-icon.btn-sm {
+    width: 32px;
+    height: 32px;
+}
+
+.btn-icon.btn-lg {
+    width: 44px;
+    height: 44px;
+}
+
+.btn-icon i {
+    font-size: 16px;
+}
+
+/* Button Groups */
+.btn-group {
+    display: inline-flex;
+    align-items: center;
+}
+
+.btn-group .btn {
+    border-radius: 0;
+    border-right: none;
+    margin: 0;
+}
+
+.btn-group .btn:first-child {
+    border-top-left-radius: var(--radius-md);
+    border-bottom-left-radius: var(--radius-md);
+}
+
+.btn-group .btn:last-child {
+    border-top-right-radius: var(--radius-md);
+    border-bottom-right-radius: var(--radius-md);
+    border-right: 1px solid;
+}
+
+.btn-group .btn.active {
+    background: var(--brand-accent);
+    color: white;
+    z-index: 1;
+}
+
+/* Floating Action Button */
+.fab {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--brand-accent), var(--accent-light));
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(244, 122, 32, 0.3);
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    z-index: 999;
+}
+
+.fab:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 16px rgba(244, 122, 32, 0.4);
+}
+
+/* Toggle Button */
+.btn-toggle {
+    position: relative;
+}
+
+.btn-toggle.active {
+    background: var(--brand-accent);
+    color: white;
+}
+
+.btn-toggle.active::after {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    border: 2px solid var(--brand-accent);
+    border-radius: inherit;
+    opacity: 0.3;
+}
+
+/* Responsive Buttons */
+@media (max-width: 768px) {
+    .btn {
+        padding: var(--space-sm) var(--space-md);
+        font-size: var(--font-size-xs);
+        min-height: 32px;
+    }
+    
+    .btn-group {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .btn-group .btn {
+        border-radius: var(--radius-md);
+        border-right: 1px solid;
+        border-bottom: none;
+        margin-bottom: var(--space-xs);
+    }
+    
+    .btn-group .btn:last-child {
+        margin-bottom: 0;
+        border-bottom: 1px solid;
+    }
+    
+    .fab {
+        bottom: 60px;
+        right: 16px;
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+    }
+}
